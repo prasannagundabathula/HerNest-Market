@@ -1,0 +1,105 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: 'Poppins', system-ui, sans-serif;
+    background-color: #fff9f5;
+    color: #29252a;
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: 'Playfair Display', Georgia, serif;
+  }
+
+  input:focus,
+  select:focus,
+  textarea:focus {
+    outline: none;
+  }
+}
+
+/* 3D Perspective & Depth Utilities (from HerNest Market Stitch Design) */
+.stage-3d {
+  perspective: 1200px;
+}
+
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+
+.depth-z-1 {
+  transform: translateZ(20px);
+}
+
+.depth-z-2 {
+  transform: translateZ(42px);
+}
+
+.depth-z-3 {
+  transform: translateZ(64px);
+}
+
+@keyframes floatSlow {
+  0%,
+  100% {
+    transform: translateY(0px) translateZ(40px);
+  }
+  50% {
+    transform: translateY(-10px) translateZ(52px);
+  }
+}
+
+@keyframes floatAlt {
+  0%,
+  100% {
+    transform: translateY(0px) translateZ(56px);
+  }
+  50% {
+    transform: translateY(8px) translateZ(68px);
+  }
+}
+
+.animate-float-slow {
+  animation: floatSlow 6s ease-in-out infinite;
+}
+
+.animate-float-alt {
+  animation: floatAlt 7.5s ease-in-out infinite;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-float-slow,
+  .animate-float-alt {
+    animation: none !important;
+  }
+  .tilt-card-inner {
+    transform: none !important;
+  }
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f7eef5;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #b9a6ac;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #783b59;
+}

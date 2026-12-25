@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="HerNest Market Symbol">
+  <rect width="64" height="64" rx="16" fill="#783B59"/>
+  <path d="M14 29.5L32 14L50 29.5" stroke="#FFF9F5" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M20 27.5V47C20 48.6569 21.3431 50 23 50H41C42.6569 50 44 48.6569 44 47V27.5" stroke="#FFF9F5" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M32 43.2C27.5 39.8 24.8 36.8 24.8 33.4C24.8 30.8 26.8 29 29.1 29C30.5 29 31.4 29.7 32 30.6C32.6 29.7 33.5 29 34.9 29C37.2 29 39.2 30.8 39.2 33.4C39.2 36.8 36.5 39.8 32 43.2Z" fill="#F4C7AE"/>
+  <path d="M26 24.5C29.5 22.8 34.5 22.8 38 24.5" stroke="#DFA9B8" stroke-width="2.2" stroke-linecap="round"/>
+  <circle cx="32" cy="18.5" r="2.2" fill="#F4C7AE"/>
+</svg>
